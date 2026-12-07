@@ -14,8 +14,9 @@ overrides:
   'brace-expansion@<1.1.16': ^1.1.16
   'brace-expansion@>=2.0.0 <2.1.2': ^2.1.2
   browserslist: ^4.28.7
-  'cross-spawn@>=7.0.0 <7.0.5': ^7.0.5
+  'cross-spawn@>=7.0.0 <7.1.1': ^7.1.1
   defu: ^6.1.5
+  'fast-uri@>=3.0.0 <3.1.9': ^3.1.9
   flatted: ^3.4.2
   'glob@>=10.2.0 <10.5.0': ^10.5.0
   'js-yaml@>=4.0.0 <4.3.2': ^4.3.2
@@ -26,5 +27,6 @@ overrides:
   'picomatch@>=4.0.0 <4.0.4': ^4.0.4
   postcss: ^8.5.23
   rollup: ^4.59.0
+  'source-map-js@<1.2.2': ^1.2.2
   tmp: ^0.2.6
   'yaml@>=2.0.0 <2.8.3': ^2.8.3
