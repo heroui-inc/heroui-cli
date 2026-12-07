@@ -68,7 +68,7 @@
     "nanospinner": "1.2.2",
     "pathe": "2.0.3",
     "posthog-node": "5.56.2",
-    "tar": "7.5.22"
+    "tar": "8.0.5"
   },
   "devDependencies": {
     "@commitlint/cli": "19.8.1",
