@@ -1,6 +1,5 @@
 import {existsSync, mkdtempSync, readdirSync, renameSync, rmSync} from 'node:fs';
 import {Readable} from 'node:stream';
-import {pipeline} from 'node:stream/promises';
 
 import retry from 'async-retry';
 import {join} from 'pathe';
@@ -43,12 +42,12 @@ export async function downloadTemplate(root: string, url: string) {
       const moved: string[] = [];
 
       try {
-        await pipeline(
-          await fetchTarStream(url),
-          tar.x({
-            cwd: staging
-          })
-        );
+        // tar 8 no longer returns a writable stream from `x()`, so hand it the
+        // download as `input` and await the extraction instead of piping
+        await tar.x({
+          cwd: staging,
+          input: await fetchTarStream(url)
+        });
 
         for (const entry of readdirSync(staging)) {
           const destination = join(root, entry);
