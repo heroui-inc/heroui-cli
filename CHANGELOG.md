@@ -1,3 +1,11 @@
+## [3.2.1](https://github.com/heroui-inc/heroui-cli/compare/v3.2.0...v3.2.1) (2026-12-08)
+
+### Bug Fixes
+
+- **deps:** override cross-spawn, fast-uri and source-map-js to patched versions ([#228](https://github.com/heroui-inc/heroui-cli/issues/228)) ([2b8177a](https://github.com/heroui-inc/heroui-cli/commit/2b8177a5ec49e167ed4b119af84eee08b6b0a10a)), closes [139-#143](https://github.com/139-/issues/143) [#146](https://github.com/heroui-inc/heroui-cli/issues/146) [#148](https://github.com/heroui-inc/heroui-cli/issues/148) [#149](https://github.com/heroui-inc/heroui-cli/issues/149)
+- **deps:** override flat-cache, sucrase and minimatch to drop vulnerable glob/minimatch ([#229](https://github.com/heroui-inc/heroui-cli/issues/229)) ([6b9e0b7](https://github.com/heroui-inc/heroui-cli/commit/6b9e0b7a7d5f3383e93ec74f3db2236c4ad8b901)), closes [#144](https://github.com/heroui-inc/heroui-cli/issues/144) [#147](https://github.com/heroui-inc/heroui-cli/issues/147) [#150](https://github.com/heroui-inc/heroui-cli/issues/150)
+- **deps:** upgrade tar to 8.0.5 and extract with the tar 8 input API ([#227](https://github.com/heroui-inc/heroui-cli/issues/227)) ([fb7c917](https://github.com/heroui-inc/heroui-cli/commit/fb7c91701d071c9cd2cd276a8c213b78535068d9))
+
 # [3.2.0](https://github.com/heroui-inc/heroui-cli/compare/v3.1.1...v3.2.0) (2026-10-29)
 
 ### Features
